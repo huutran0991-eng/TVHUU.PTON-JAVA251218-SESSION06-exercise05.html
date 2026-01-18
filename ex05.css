@@ -1,0 +1,90 @@
+
+/* ヘッダー */
+.header {
+  background-color: green;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px ;
+  font-size: 10px;
+
+}
+
+.header h5 {
+  margin:0;
+
+}
+
+.header nav a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+  /* ここで word-spacing が使えない理由 は：
+
+word-spacing は「文字と文字（単語）」の間隔用で、
+要素（タグ）と要素の間隔には効かないから です。
+方法② flex + gap（おすすめ）
+nav {
+  display: flex;
+  gap: 20px;　
+ */
+}
+
+.header nav a:hover {
+  text-decoration: underline;
+}
+
+/* プロフィール */
+.intro{
+    background-color: rgba(192, 192, 192, 0.127);
+    font-size: 25px;
+    padding: 50px;
+    text-align: center;
+}
+.pagraghap{
+    font-size: 15px;
+    margin-bottom: 10px;
+    line-height: 0;
+}
+
+
+/* プロジェクト */
+.projects {
+    padding: 20px;
+ 
+}
+
+.project-list {
+  display: flex;
+  gap: 50px;
+
+}
+
+.project {
+  background-color: #000000e1;
+  color: white;
+  padding: 15px 0;
+  width: 50%;
+  text-align: center;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.project:hover {
+  background-color: #444a55;
+}
+.footer{
+    background-color: rgba(192, 192, 192, 0.374);
+    text-align: center;
+    font-size: 20px;
+    padding: 5px;
+   
+
+}
+.footer a{
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+}
+
